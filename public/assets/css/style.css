@@ -78,7 +78,7 @@ p{
 }
 
 section{
-  width: 80%;
+  width:60%;
   margin: 0 auto;
   
 }
@@ -339,10 +339,8 @@ header.scrolled{
 /* SECTION PROJETS ********************************************************/
 
 .projets{
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
+  gap: 0rem;
+
   
 
   p{
@@ -356,7 +354,7 @@ header.scrolled{
 }
 
 .projet-divs{
-  width: 100%;
+
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -596,7 +594,7 @@ footer{
 .row {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
-  gap: 2rem;
+
 }
 
 .col-1 {
