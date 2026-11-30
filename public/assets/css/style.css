@@ -77,11 +77,11 @@ p{
   color: var(--Grey);
 }
 
-section{
-  width:60%;
+/* section{
+  width: 80%;
   margin: 0 auto;
   
-}
+} */
 
 section:not(:first-child){
   padding-block: 3rem 15rem;
@@ -334,13 +334,20 @@ header.scrolled{
   }
 }
 
-
+.profil-divs{
+  width: 95%;
+  padding-bottom: 3rem;
+  border-top: 1px solid rgb(from var(--Grey) r g b / 20%);
+  border-bottom: 1px solid rgb(from var(--Grey) r g b / 20%);
+}
 
 /* SECTION PROJETS ********************************************************/
 
 .projets{
-  gap: 0rem;
-
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
   
 
   p{
@@ -354,7 +361,7 @@ header.scrolled{
 }
 
 .projet-divs{
-
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -988,35 +995,33 @@ header nav {
     
   }
 
-  section{
-    padding-inline: 3rem;
-  }
+
   .btns{
     flex-direction: column;
     width: 90%;
   }
 
+  .hero{
+    height: fit-content;
+  }
 
 
   .profil-divs{
     flex-direction: column;
   }
 
-  .profil-divs:not(:first-child){
-    padding-top: 3rem;
-   border-top: 1px solid rgb(from var(--Grey) r g b / 20%);
-  }
 
   .sous-titre-grey{
     padding-bottom: 1Rem;
   }
+  
 
   .projet-divs{
     width: 100%;
     flex-direction: column;
     justify-content: start;
     align-items: start;
-    gap: 2rem;
+    gap: 3rem;
 
     a{
       margin: 0rem;

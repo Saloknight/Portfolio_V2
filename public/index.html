@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,40 +8,40 @@
     <script src="assets/js/main.js" defer></script>
     <title>Portfolio Nicolas Martins</title>
 </head>
-<header>
-    <img src="assets/img/PP.svg" alt="Logo Saloknight SVG">
-    <nav alt="navigation">
-        <li><a href="#Acceuil" alt="Boutton Acceuil">Acceuil</a></li>
-        <li><a href="#Profil"alt="Boutton Profil">Profil</a></li>
-        <li><a href="#Projets"alt="Boutton Projets">Projets</a></li>
-        <li><a href="#Competences"alt="Boutton Compétences">Compétences</a></li>
-        <li><a href="#Contact"alt="Boutton Contact">Contact</a></li>
-        <a class="btn-red nav-git hidden" href="https://github.com/Saloknight/" target="_blank" alt="Boutton Github">Github</a>
-    </nav>
-    <div class="header-btn">
-        <a class="btn-red btn-git" href="https://github.com/Saloknight/" target="_blank" alt="Boutton Github">Github</a>
-        <a href="" class="hbg">
-            <span style="--pos:1"></span>
-            <span style="--pos:2"></span>
-            <span style="--pos:3"></span>
-        </a>
-    </div>
-</header>
 <body>
+    <header>
+        <img src="assets/img/PP.svg" alt="Logo Saloknight SVG">
+        <nav aria-label="Navigation principale">
+            <li><a href="#Acceuil">Acceuil</a></li>
+            <li><a href="#Profil">Profil</a></li>
+            <li><a href="#Projets">Projets</a></li>
+            <li><a href="#Competences">Compétences</a></li>
+            <li><a href="#Contact">Contact</a></li>
+            <a class="btn-red nav-git hidden" href="https://github.com/Saloknight/" target="_blank">Github</a>
+        </nav>
+        <div class="header-btn">
+            <a class="btn-red btn-git" href="https://github.com/Saloknight/" target="_blank">Github</a>
+            <a href="" class="hbg">
+                <span style="--pos:1"></span>
+                <span style="--pos:2"></span>
+                <span style="--pos:3"></span>
+            </a>
+        </div>
+    </header>
 
-    <secttion class="hero" id="Acceuil">
+    <section class="hero" id="Acceuil">
         <!-- <img src="assets/img/PP.svg" alt="Logo Saloknight"> -->
         <h1>Nicolas Martins</h1>
         <p class="sous-titre">Développeur web · alias saloknight</p>
         <h3 class="description">Étudiant en développement web, passionné d'informatique, je cherche un stage avec opportunité d'alternance. Pragmatique et motivé, je souhaite m'investir concrètement dans vos projets tout en développant ma pratique.</h3>
         <p class="competences">HTML · CSS · JavaScript · PHP · SQL · WordPress</p>
         <div class="btns">
-            <a href="" class="btn-red">Voir mes projets</a>
-            <a class="btn-black" href="assets/docs/Cv_Nicolas_Martins.pdf" download="Cv_Nicolas_Martins" alt="Boutton Télécharger mon CV">Télécharger mon CV</a>
+            <a href="#Projets" class="btn-red">Voir mes projets</a>
+            <a class="btn-black" href="assets/docs/Cv_Nicolas_Martins.pdf" download="Cv_Nicolas_Martins">Télécharger mon CV</a>
         </div>
-    </secttion>
+    </section>
 
-    <section class="profil" id="Profil">
+    <section id="Profil">
         <div class="container">
             <div class="row">
                 <div class="section-title col-12">
@@ -53,8 +53,7 @@
                         Étudiant en Bachelor Développement Web, je recherche une alternance en développement web (front & back-end) pour concevoir des applications fiables et performantes, tout en faisant évoluer mes pratiques techniques.
                     </p>
                 </div>
-                
-                    <div class="profil-divs col-6">
+                <div class="profil-divs col-6 col-sm-12">
                         <p class="sous-titre-grey">En cours</p>
                         <div class="experiences">
                             <h3>Bachelor Informatique</h3>
@@ -63,8 +62,8 @@
                                 Cursus de trois ans en développement, avec une spécialisation développement web.
                             </p>
                         </div>
-                    </div>
-                    <div class="profil-divs col-6">
+                </div>
+                <div class="profil-divs col-6 col-sm-12">
                         <p class="sous-titre-grey">avril – juin 2026</p>
                         <div class="experiences">
                             <h3>Stagiaire</h3>
@@ -73,8 +72,8 @@
                                 Spécification d’un ALM (1 200 exigences), tests Cypress (TDD), CI/CD sur Gitea, connecteur MQTT en Python.
                             </p>
                         </div>
-                    </div>
-                    <div class="profil-divs col-6">
+                </div>
+                <div class="profil-divs col-6 col-sm-12">
                         <p class="sous-titre-grey">2022 – 2025</p>
                         <div class="experiences">
                             <h3>Baccalauréat NSI et Mathématiques</h3>
@@ -83,8 +82,8 @@
                                 Un diplôme qui a confirmé mon envie de me diriger vers le développement.
                             </p>
                         </div>
-                    </div>
-                    <div class="profil-divs col-6">
+                </div>
+                <div class="profil-divs col-6 col-sm-12">
                         <p class="sous-titre-grey">2024</p>
                         <div class="experiences">
                             <h3>Affrontement de développement (Python)</h3>
@@ -93,8 +92,8 @@
                                 Création d'un jeu en Python avec l'API de Jusdeliens, suivie d'un affrontement en équipe de 3 contre 3.
                             </p>
                         </div>
-                    </div>
-                    <div class="profil-divs col-6">
+                </div>
+                <div class="profil-divs col-6 col-sm-12">
                         <p class="sous-titre-grey">2024</p>
                         <div class="experiences">
                             <h3>Olympiades de mathématiques</h3>
@@ -103,8 +102,8 @@
                                 Résolution de problèmes complexes en autonomie et en groupe.
                             </p>
                         </div>
-                    </div>
-                    <div class="profil-divs col-6">
+                </div>
+                <div class="profil-divs col-6 col-sm-12">
                         <p class="sous-titre-grey">juin – juillet 2023</p>
                         <div class="experiences">
                             <h3>Stagiaire</h3>
@@ -113,8 +112,7 @@
                                 Maintenance des serveurs, mise en place de matériel, début de l’apprentissage du HTML.
                             </p>
                         </div>
-                    </div>
-                
+                </div>
             </div>
         </div>
     </section>
@@ -133,7 +131,7 @@
                         <p>Site fait principalement en JavaScript pour créer un panier.</p>
                     </div>
                     <a href="assets/sites/panier/index.html" target="_blank">Voir le site →</a>
-                    
+
                     <div class="hover-prjt">
                         <img src="assets/img/Site_panier.png" alt="Image de presentation site bulle de sue" loading="lazy">
                         <div class="desc">
@@ -272,7 +270,7 @@
             <h2>Contact</h2>
         </div>
         <p>N’hésitez pas à me contacter, je vous répondrai dans les plus brefs délais.</p>
-        <form action="Contact" method="POST" class="row form">
+        <form action="Contact" method="POST" class="row">
 
             <div class="small-form">
                 <label>Nom*</label>
@@ -299,7 +297,7 @@
                 <input required name="objet" type="text" placeholder="Objet de votre message">
             </div>
 
-            <div class="big-form ">
+            <div class="big-form">
                 <label>Message*</label>
                 <textarea required name="message"></textarea>
             </div>
@@ -314,13 +312,11 @@
                 </label>
             </div>
 
-            <div class=" submit">
+            <div class="submit">
                 <button type="submit" class="send">Envoyer</button>
             </div>
         </form>
     </section>
-
-
     <footer>
         <p class="sous-titre-grey">© 2026 Nicolas Martins. Tous droits réservés</p>
     </footer>
