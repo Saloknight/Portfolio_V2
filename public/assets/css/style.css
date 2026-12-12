@@ -341,6 +341,12 @@ header.scrolled{
   border-bottom: 1px solid rgb(from var(--Grey) r g b / 20%);
 }
 
+/* .profil-title{
+  text-align: center;
+  font-size: 180%;
+  padding-block: 2.5rem 1rem;
+} */
+
 /* SECTION PROJETS ********************************************************/
 
 .projets{
@@ -515,7 +521,7 @@ header.scrolled{
 }
 
 .contact form {
-  width: 80%;
+  width: 1300px;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -594,7 +600,7 @@ footer{
 /* GRID *************************************************************/
 
 .container {
-  width: 1000px;
+  width: 1300px;
   margin-inline: auto;
 }
 
@@ -725,7 +731,9 @@ section{
   width: 100%;
 }
 
-
+.contact form {
+  width: 1000px;
+}
 
 
 }
@@ -786,6 +794,10 @@ section{
   .col-sm-12 {
     grid-column: span 12;
   }
+
+  .contact form {
+  width: 700px;
+}
 }
 
 @media screen and (max-width: 750px) {
@@ -857,6 +869,10 @@ section{
     width: 100%;
   }
 
+
+  .contact form {
+  width: 90%;
+}
 
 
 
