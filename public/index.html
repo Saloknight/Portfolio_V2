@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="../public/">
     <link rel="icon" type="image/png" href="assets/img/PP.svg">
     <link rel="stylesheet" href="assets/css/style.css">
     <script src="assets/js/main.js" defer></script>
@@ -342,36 +343,38 @@
             <h2>Contact</h2>
         </div>
         <p>N’hésitez pas à me contacter, je vous répondrai dans les plus brefs délais.</p>
-        <form action="Contact" method="POST" class="row">
+        {{retour}}
+        <form action="../src/index.php#Contact" method="POST" class="row">
+            <input type="hidden" name="token" value="{{token}}">
 
             <div class="small-form">
                 <label>Nom*</label>
-                <input required name="nom" type="text" placeholder="Nom">
+                <input required name="nom" type="text" placeholder="Nom" value="{{nom}}">
             </div>
 
             <div class="small-form">
                 <label>Prénom*</label>
-                <input required name="prenom" type="text" placeholder="Prenom">
+                <input required name="prenom" type="text" placeholder="Prenom" value="{{prenom}}">
             </div>
 
             <div class="small-form">
                 <label>Mail*</label>
-                <input required name="email" type="email" placeholder="votre-mail@gmail.com">
+                <input required name="email" type="email" placeholder="votre-mail@gmail.com" value="{{email}}">
             </div>
 
             <div class="small-form">
                 <label>Téléphone</label>
-                <input name="telephone" type="tel" placeholder="06 06 06 06 06">
+                <input name="telephone" type="tel" placeholder="06 06 06 06 06" value="{{telephone}}">
             </div>
             
             <div class="big-form">
                 <label>Objet*</label>
-                <input required name="objet" type="text" placeholder="Objet de votre message">
+                <input required name="objet" type="text" placeholder="Objet de votre message" value="{{objet}}">
             </div>
 
             <div class="big-form">
                 <label>Message*</label>
-                <textarea required name="message"></textarea>
+                <textarea required name="message">{{message}}</textarea>
             </div>
 
             <div class="big-form sous-titre-grey">* Champs obligatoire</div>
