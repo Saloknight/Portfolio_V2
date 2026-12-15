@@ -22,6 +22,11 @@ $f = [
 $retour = '';
 
 if ($page === 'accueil' && $_SERVER['REQUEST_METHOD'] === 'POST') {
+    if (champ('website') !== '') {
+        header('Location: index.php?envoye=1#Contact');
+        exit;
+    }
+
     $f = [
         'nom' => champ('nom'),
         'prenom' => champ('prenom'),
@@ -33,7 +38,10 @@ if ($page === 'accueil' && $_SERVER['REQUEST_METHOD'] === 'POST') {
     $retour = verifier_formulaire($f);
 
     if ($retour === '') {
-        if (enregistrer_message($f)) {
+        $sauvegarde = enregistrer_message($f);
+        $envoi = envoyer_message($f);
+
+        if ($envoi) {
             // Redirection : évite un double envoi si on actualise
             $uri = basename($_SERVER['PHP_SELF']) === 'index.php'
                 ? 'index.php?envoye=1#Contact'
@@ -41,7 +49,9 @@ if ($page === 'accueil' && $_SERVER['REQUEST_METHOD'] === 'POST') {
             header('Location: ' . $uri);
             exit;
         }
-        $retour = "Le message n'a pas pu être enregistré.";
+        $retour = $sauvegarde
+            ? "Le message est enregistré, mais l'e-mail n'a pas pu être envoyé."
+            : "Le message n'a pas pu être enregistré ni envoyé.";
     }
 } elseif (isset($_GET['envoye'])) {
     $retour = 'Merci, ton message est envoyé.';

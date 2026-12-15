@@ -344,8 +344,12 @@
         </div>
         <p>N’hésitez pas à me contacter, je vous répondrai dans les plus brefs délais.</p>
         {{retour}}
-        <form action="../src/index.php#Contact" method="POST" class="row">
+        <form action="../index.php#Contact" method="POST" class="row">
             <input type="hidden" name="token" value="{{token}}">
+            <div aria-hidden="true" style="position:absolute;left:-10000px">
+                <label for="website">Ne pas remplir</label>
+                <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
 
             <div class="small-form">
                 <label>Nom*</label>
