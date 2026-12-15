@@ -44,8 +44,8 @@ if ($page === 'accueil' && $_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($envoi) {
             // Redirection : évite un double envoi si on actualise
             $uri = basename($_SERVER['PHP_SELF']) === 'index.php'
-                ? 'index.php?envoye=1#Contact'
-                : '/index.php?envoye=1#Contact';
+                ? 'envoye=1#Contact'
+                : '/envoye=1#Contact';
             header('Location: ' . $uri);
             exit;
         }
